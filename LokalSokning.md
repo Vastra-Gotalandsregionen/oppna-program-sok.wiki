@@ -1,22 +1,24 @@
 
-Det är möjligt att avgränsa sin sökning till endast den avdelning man befinner sig på. Avgränsningen kallas för scope.
+
+
+Det ?r m?jligt att avgr?nsa sin s?kning till endast den avdelning man befinner sig p?. Avgr?nsningen kallas f?r scope.
 
 #API
 
-API:t för denna avgränsning är genom filter-parametern.
-	
-	http://<url_to_search_server>/?q#<query>&filter#scope:<searchscope>&scoped#true
-	
+API:t f?r denna avgr?nsning ?r genom filter-parametern.
+
+    ![](http://<url_to_search_server>/?q#<query>&filterscope:<searchscope>&scoped=true)
+    
 ##Adresser
-	
-	 http://vgas0313.vgregion.se/?q#<query>&scoped#true&filter#scope:<searchscope>
-	 http://beta-hitta.vgregion.se/?q#<query>&scoped#true&filter#scope:<searchscope>
-	
-Exempel på url för frågan "diabetes" från webbplatsen "Nu-sjukvården" blir: http://beta-hitta.vgregion.se/?q#diabetes&scoped#true&filter#scope:VGRegionnu
 
-##Avgränsning på huvudnivå
-Vissa siter är uppdelade i scope på olika nivåer. Det gäller exempelvis Sahlgrenska som har huvudnivån Sahlgrenska och därefter undernivåer som Sahlgrenska Område 1, Sahlgrenska Område 2, osv. För att få med alla undernivåer vid en scope-avgränsning lägger man till en asterix till filter-parametern.
+     ![](http://vgas0313.vgregion.se/?q#<query>&scopedtrue&filter=scope:<)
+     ![](http://beta-hitta.vgregion.se/?q#<query>&scopedtrue&filter=scope:<)
+    
+Exempel p? url f?r fr?gan "diabetes" fr?n webbplatsen "Nu-sjukv?rden" blir: http://beta-hitta.vgregion.se/?q#diabetes&scopedtrue&filter=scope:VGRegionnu
 
-Exempel för Sahlgrenska: http://beta-hitta.vgregion.se/?q#diabetes&scoped#true&filter#scope:VGIntrasu*
+##Avgr?nsning p? huvudniv?
+Vissa siter ?r uppdelade i scope p? olika niv?er. Det g?ller exempelvis Sahlgrenska som har huvudniv?n Sahlgrenska och d?refter underniv?er som Sahlgrenska Omr?de 1, Sahlgrenska Omr?de 2, osv. F?r att f? med alla underniv?er vid en scope-avgr?nsning l?gger man till en asterix till filter-parametern.
 
-Ovanstående sökning ger träffar i alla sidor med scope som inleds med VGIntrasu
+Exempel f?r Sahlgrenska: http://beta-hitta.vgregion.se/?q#diabetes&scopedtrue&filter=scope:VGIntrasu*
+
+Ovanst?ende s?kning ger tr?ffar i alla sidor med scope som inleds med VGIntrasu
