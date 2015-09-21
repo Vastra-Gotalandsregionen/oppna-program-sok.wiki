@@ -1,17 +1,17 @@
 
-Hur pubsubhubbub kan anv?ndas f?r s?k
+Hur pubsubhubbub kan användas för sök
 
-#Pubsubhubbub och RSS-fl?den
+#Pubsubhubbub och RSS-flöden
 
-Pubsubhubbub kan inte hj?lpa oss med att avlasta RSS:er fr?n s?kmotorn.
+Pubsubhubbub kan inte hjälpa oss med att avlasta RSS:er från sökmotorn.
 
-I Pubsubhubbub arbetar man med fl?den, d?r ett fl?de har en unik url och inneh?ller ett antal items. N?r ett nytt item producerats i fl?det signaleras detta till pubsubhubbub som trycker ut uppdateringen till alla servrar som lyssnar p? detta fl?de.
+I Pubsubhubbub arbetar man med flöden, där ett flöde har en unik url och innehåller ett antal items. När ett nytt item producerats i flödet signaleras detta till pubsubhubbub som trycker ut uppdateringen till alla servrar som lyssnar på detta flöde.
 
-EFtersom det ?r content servern som meddelar pubsubhubbbub beh?ver den veta n?r ett item tillh?r ett visst fl?de. Detta ?r l?tt f?r statiska fl?den (ex.vis en blogg) men f?r en s?kfl?de ?r det sv?rare. Eftersom varje nytt dokument som indexeras potentiellt kan st?mma in i ett RSS-fl?de som en anv?ndare satt upp m?ste s?kmotorn kontrollera om det nya dokumentet h?r till ett uppsatt fl?de. Eftersom RSS-fl?den kan s?ttas upp hur som helst av anv?ndarna kommer det finnas ett stort antal unika RSS-fl?den. Det inneb?r att f?r varje dokument som kommer in m?ste s?kmotorn g?ra en s?kning f?r varje uppsatt RSS-fl?de f?r att se om dokumentet passar in och is?fall signalera till pubsubhubbub. Detta blir v?ldigt prestandakr?vande.
+EFtersom det är content servern som meddelar pubsubhubbbub behöver den veta när ett item tillhör ett visst flöde. Detta är lätt för statiska flöden (ex.vis en blogg) men för en sökflöde är det svårare. Eftersom varje nytt dokument som indexeras potentiellt kan stämma in i ett RSS-flöde som en användare satt upp måste sökmotorn kontrollera om det nya dokumentet hör till ett uppsatt flöde. Eftersom RSS-flöden kan sättas upp hur som helst av användarna kommer det finnas ett stort antal unika RSS-flöden. Det innebär att för varje dokument som kommer in måste sökmotorn göra en sökning för varje uppsatt RSS-flöde för att se om dokumentet passar in och isåfall signalera till pubsubhubbub. Detta blir väldigt prestandakrävande.
 
-Man skulle kunna schemal?gga signaleringen men faktum kvarst?r att s?kmotorn m?ste g?ra en s?kning f?r alla RSS-fl?den och alla dokument och det blir v?ldigt kostsamt.
+Man skulle kunna schemalägga signaleringen men faktum kvarstår att sökmotorn måste göra en sökning för alla RSS-flöden och alla dokument och det blir väldigt kostsamt.
 
-F?r att avlasta s?kmotorn fr?n RSS-fl?den ?r det b?ttre att implementera en vanlig cache som h?ller RSS-fl?dena.
+För att avlasta sökmotorn från RSS-flöden är det bättre att implementera en vanlig cache som håller RSS-flödena.
 
 #Pubsubhubbub och indexering
 Se  [ https://github.com/Vastra-Gotalandsregionen/oppna-program-pubsub-service/wiki/PubsubhubbubAnvandning ]  ( https://github.com/Vastra-Gotalandsregionen/oppna-program-pubsub-service/wiki/PubsubhubbubAnvandning ) 
